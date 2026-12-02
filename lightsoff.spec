@@ -3,11 +3,11 @@
 
 Name:		lightsoff
 Version:	50.0
-Release:	3
+Release:	4
 Summary:	GNOME Lightsoff game
 License:	GPLv2+ and CC-BY-SA
 Group:		Games/Puzzles
-URL:		https://wiki.gnome.org/Lightsoff
+URL:		https://wiki.gnome.org/Apps/Lightsoff
 Source0:	https://download.gnome.org/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 BuildRequires:	pkgconfig(clutter-1.0) >= 1.0.0
 BuildRequires:	pkgconfig(clutter-gtk-1.0) >= 1.0.0
